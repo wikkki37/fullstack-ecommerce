@@ -10,7 +10,7 @@ VKART is a single-vendor, multi-category e-commerce learning project built with 
 ## Day 3: Project Initialization (21 December 2026)
 
 ### Status summary
-Tasks 1 to 7 are completed. Task 8 (this report) is in progress until this file is pushed. Day 4 has not been started.
+All Day 3 tasks (1 to 8) are completed, and the progress report has been verified on GitHub. Day 4 has not been started.
 
 ### Assigned tasks
 | Task | Topic | Status |
@@ -22,7 +22,7 @@ Tasks 1 to 7 are completed. Task 8 (this report) is in progress until this file 
 | 5 | Configure Spring Boot and MySQL connectivity | Completed |
 | 6 | Run and verify frontend, backend and MySQL together | Completed |
 | 7 | Connect the project to GitHub | Completed |
-| 8 | Day 3 recap and progress report | In progress |
+| 8 | Day 3 recap and progress report | Completed |
 
 ### Environment
 - Java 21, Node.js v24.22.0, npm 11.19.1, MySQL 8.0.46
